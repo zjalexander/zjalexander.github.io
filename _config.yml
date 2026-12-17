@@ -1,0 +1,5 @@
+title: IcePotato Dot Net
+description: Writing about things I find interesting.
+theme: minima
+plugins:
+  - jekyll-feed
