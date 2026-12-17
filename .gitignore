@@ -1,0 +1,23 @@
+# --- Private & Unfinished Content ---
+_drafts/
+_private/
+_assets_raw/
+
+# Catch-all: ignore any file starting with "draft-" or "private-" anywhere
+draft-*.md
+private-*.md
+*.draft.md
+
+# --- Jekyll Build Artifacts (GitHub builds these for you) ---
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+vendor/
+Gemfile.lock
+
+# --- Windows & OneDrive Clutter ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.lnk
