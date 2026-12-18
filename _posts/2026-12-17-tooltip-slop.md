@@ -36,7 +36,7 @@ There's another mechanic in this game where ore you collect is processed to earn
 
 ![Header: "Y" button glyph, "Move". Detail text: "Press Y * Y again places it"](</images/y to move.png>)
 
-Even this tiny button guide is too verbose! "Y to pick up and place". "Y again places it" 
+Even this tiny button guide is too verbose. "Press to pick up and place". The button glyph is already telling you what button to press!  
 
 In contrast, the explain text for a game in a similar genre like [Feed the Reactor](https://store.steampowered.com/app/4009730/Feed_the_Reactor/) is conveyed quite straightforwardly:
 
